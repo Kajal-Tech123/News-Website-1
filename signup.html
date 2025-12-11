@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <style>
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+     }
+     body {
+      background: #ccc;
+     }
+     header {
+       width: 100%;
+       height: 100px;
+     }
+     nav li {
+      list-style-type: none;
+     }
+     nav ul a{
+       text-decoration: none;
+       color: #ccc;
+       font-size: 18px;
+     }
+    nav a:hover {
+        color: #84322a;
+        color: #fff;
+      }
+     nav ul {
+       display: flex;
+       justify-content: space-around;
+       align-items: center;
+       background-color:#333;
+       width: 100%;
+       height: 60px;
+       position: fixed;
+       border-radius: 5px;
+     }
+     .login-container {
+       margin-top: auto;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       justify-content: center;
+       gap: 15px;
+       /* background-color: blue; */
+       width: 350px;
+       padding: 25px;
+       border-radius: 8px;
+       box-shadow: 10px 10px 5px grey;
+       border: 2px solid grey;
+       background: #fff;
+       border: none;
+       
+     }
+     main {
+       text-align: center;
+       width: 100vw;
+       height: 50vh;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+     }
+     .login-container h1{
+       margin: 25px;
+     }
+     .login-container .input{
+        width: 100%;
+        padding: 10px 5px;
+        border: none;
+        outline: none;
+        border-bottom: 2px solid grey; 
+     }
+     .login-container .input:focus {
+       border-bottom: 2px solid rgb(25, 109, 220);
+     }
+     .btn {
+       width: 100%;
+       padding: 10px 5px;
+       width: 100%;
+       background-color: #333;
+       border: none;
+       color: #fff;
+       border-radius: 6px;
+       font-size: 15px;
+       
+     }
+      .login-box a {
+      text-decoration: none;
+      color:rgb(25, 109, 220);
+     }  
+    
+  </style>
+</head>
+<body>
+   <header>
+       <nav>
+         <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+         </ul>
+       </nav>
+   </header>
+
+   <!-- login_container -->
+    <main>
+    <form class="login-container" action="/submit" method="post">
+       <h1>Sign Up</h1>
+       <input type="text" name="username" id="username" placeholder="Username" class="input" required>
+       <label for="username"></label>
+       <input type="email" name="email" id="email" placeholder="Email" class="input" required>
+       <label for="email"></label>
+       <input type="password" name="password" id="password" placeholder="Password" class="input" required>
+       <label for="password"></label>
+       <input type="password" name="password" id="password" placeholder="Confirm Password" class="input" required>
+       <label for="password"></label>
+       <button type="submit" class="btn" class="input">Create Account</button>
+       <div class="login-box">
+          <span>Already have an account?<a href="login.html"> Login</a></span>
+       </div>
+      
+    </form>
+    </main>
+
+</body>
+</html>
